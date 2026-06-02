@@ -18,7 +18,7 @@ export default function Logo({ variant = "navbar", className = "" }: LogoProps) 
         alt=""
         width={isFooter ? 44 : 36}
         height={isFooter ? 44 : 36}
-        className={`shrink-0 rounded-xl object-contain ${
+        className={`shrink-0 rounded-xl object-contain dark:brightness-0 dark:invert ${
           isFooter ? "h-11 w-11" : "h-9 w-9"
         }`}
         priority
