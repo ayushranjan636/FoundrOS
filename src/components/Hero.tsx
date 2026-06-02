@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
-import { TAGLINE } from "@/lib/content";
+import { TAGLINE, CONSOLE_LOGIN_URL } from "@/lib/content";
 
 const team = [
   { name: "Alex Chen", role: "CEO", dept: "Executive", grad: "from-ios-blue to-ios-indigo" },
@@ -62,10 +62,10 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.36 }}
           className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
         >
-          <Link href="/#cta" className="ios-button-primary">
+          <a href={CONSOLE_LOGIN_URL} className="ios-button-primary">
             Build Your AI Company
             <ArrowRight size={18} />
-          </Link>
+          </a>
           <Link href="/features" className="ios-button-secondary">
             See How It Works
           </Link>

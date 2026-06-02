@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import { CONSOLE_LOGIN_URL } from "@/lib/content";
 
 export default function CTA({
   eyebrow = "Ready to scale?",
@@ -42,11 +43,11 @@ export default function CTA({
 
           <div className="relative mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a
-              href="#"
+              href={CONSOLE_LOGIN_URL}
               className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-4 text-[15px] font-semibold text-ios-blue transition-transform duration-200 hover:scale-[1.03]"
               style={{ boxShadow: "0 8px 24px rgba(0,0,0,0.18)" }}
             >
-              Get Early Access
+              Get Started
               <ArrowRight size={18} />
             </a>
             <a

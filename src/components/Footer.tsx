@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { TAGLINE } from "@/lib/content";
+import Logo from "@/components/Logo";
 
 const columns = [
   {
@@ -37,17 +37,9 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div>
-            <Link href="/" className="flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-ios-blue to-ios-indigo text-sm font-bold text-white">
-                F
-              </div>
-              <span className="text-[17px] font-semibold text-foreground">
-                FoundrOS
-              </span>
-            </Link>
+            <Logo variant="footer" />
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-faint">
-              {TAGLINE}. Build, manage, and scale entire AI workforces that run
-              24/7.
+              Build, manage, and scale entire AI workforces that run 24/7.
             </p>
           </div>
 

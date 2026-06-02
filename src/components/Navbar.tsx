@@ -6,6 +6,8 @@ import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import ThemeToggle from "./ThemeToggle";
+import Logo from "./Logo";
+import { CONSOLE_LOGIN_URL } from "@/lib/content";
 
 const navLinks = [
   { label: "Features", href: "/features" },
@@ -45,14 +47,7 @@ export default function Navbar() {
           scrolled ? "glass ios-shadow" : "glass border-transparent"
         }`}
       >
-        <Link href="/" className="flex items-center gap-2.5 pl-1">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-ios-blue to-ios-indigo text-sm font-bold text-white shadow-[0_4px_14px_rgba(10,132,255,0.4)]">
-            F
-          </div>
-          <span className="text-[17px] font-semibold tracking-tight text-foreground">
-            FoundrOS
-          </span>
-        </Link>
+        <Logo variant="navbar" className="pl-1" />
 
         <div className="hidden items-center gap-1 md:flex">
           {navLinks.map((link) => (
@@ -79,12 +74,12 @@ export default function Navbar() {
 
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <Link
-            href="/#cta"
+          <a
+            href={CONSOLE_LOGIN_URL}
             className="ios-button-primary hidden !px-5 !py-2.5 !text-[14px] md:inline-flex"
           >
             Get Started
-          </Link>
+          </a>
           <button
             onClick={() => setMobileOpen((v) => !v)}
             className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface/60 text-foreground md:hidden"
@@ -117,12 +112,12 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
-            <Link
-              href="/#cta"
+            <a
+              href={CONSOLE_LOGIN_URL}
               className="ios-button-primary mt-2 w-full !text-[15px]"
             >
               Get Started
-            </Link>
+            </a>
           </motion.div>
         )}
       </AnimatePresence>

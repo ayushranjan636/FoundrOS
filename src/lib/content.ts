@@ -33,6 +33,8 @@ import {
 
 export const TAGLINE = "Where AI Becomes Your Team";
 
+export const CONSOLE_LOGIN_URL = "https://console.foundros.space/login";
+
 export type Accent =
   | "blue"
   | "purple"
